@@ -1,0 +1,14 @@
+{
+  "name": "buooy-cloudflare-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static multipage website for Buooy, built for Cloudflare Pages.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && npx wrangler pages dev dist"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Buooy",
+  "short_name": "Buooy",
+  "description": "Applied AI execution for leadership teams that need operating leverage, not theatre.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1624",
+  "theme_color": "#0d1624",
+  "icons": [
+    {
+      "src": "/assets/images/brand/symbol-square.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
